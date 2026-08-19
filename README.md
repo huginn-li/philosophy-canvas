@@ -67,21 +67,21 @@
 
 ```bash
 # 查看仓库中可安装的 Skill
-npx skills add 你的GitHub用户名/philosophy-canvas --list
+npx skills add huginn-li/philosophy-canvas --list
 
 # 安装到 Claude Code，全局可用
-npx skills add 你的GitHub用户名/philosophy-canvas -g -a claude-code
+npx skills add huginn-li/philosophy-canvas -g -a claude-code
 
 # 安装到 Codex，全局可用
-npx skills add 你的GitHub用户名/philosophy-canvas -g -a codex
+npx skills add huginn-li/philosophy-canvas -g -a codex
 ```
 
-> 发布前请将 `你的GitHub用户名/philosophy-canvas` 替换成真实仓库地址。
+> 本项目仓库地址为 `huginn-li/philosophy-canvas`。
 
 也可以直接使用完整 GitHub 地址：
 
 ```bash
-npx skills add https://github.com/你的GitHub用户名/philosophy-canvas -g -a claude-code
+npx skills add https://github.com/huginn-li/philosophy-canvas -g -a claude-code
 ```
 
 `npx skills` 会读取仓库中的 `SKILL.md`，并将 `references/` 中的配套规则一起安装。默认安装到当前项目；加上 `-g` 后安装到用户级目录。
