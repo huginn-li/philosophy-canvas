@@ -10,6 +10,10 @@
 - 朋友圈文案和短内容；
 - 想做成漫画配图、但还没有画面构思的抽象想法。
 
+<p align="center">
+  <img src="./assets/readme/hero-thought-to-image.png" width="100%" alt="一段未成形的想法，经理解后变成可确认的画面">
+</p>
+
 ## 它解决什么问题
 
 普通的“文字生成图片”容易抓住原文中最容易被画出来的词：
@@ -27,6 +31,10 @@
 
 关键不是“画得更复杂”，而是让使用者在出图之前有机会判断：**这个构思真的接近我想说的吗？**
 
+<p align="center">
+  <img src="./assets/readme/comparison-literal-vs-meaning.png" width="100%" alt="同样是“雾”和“重”，关键词直译和真正理解感受不会得到同一种画面">
+</p>
+
 ## 核心工作流
 
 ```text
@@ -43,6 +51,10 @@
 输出 AI 绘图提示词
 ```
 
+<p align="center">
+  <img src="./assets/readme/workflow-from-text-to-prompt.png" width="100%" alt="从原文到绘图提示词，中间有判断、构思和确认三步">
+</p>
+
 ### 必须先确认，再输出提示词
 
 哲思画布不会拿到文字后直接生成最终提示词。
@@ -56,6 +68,10 @@
 5. 每一栏画什么、标注什么文字。
 
 你确认构思后，它才进入提示词输出阶段。如果理解偏了，可以在这里改，而不是等一张已经画错的图出来以后再修饰细节。
+
+<p align="center">
+  <img src="./assets/readme/confirmation-before-output.png" width="100%" alt="AI 给出候选构思，使用者保留确认、修改或推翻它的权利">
+</p>
 
 ## 快速开始
 
